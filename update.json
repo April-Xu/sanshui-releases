@@ -1,0 +1,5 @@
+{
+  "version": "1.6.7",
+  "url": "https://github.com/April-Xu/sanshui-releases/releases/download/v1.6.7/Sanshui-1.6.7.dmg",
+  "notes": "• 修复双显示器出现两个Sanshui（canJoinAllSpaces从overlay移除）\n• 修复发送消息无反应（AppleScript→CGEvent，更可靠）"
+}
